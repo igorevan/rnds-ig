@@ -1,0 +1,37 @@
+<div xmlns="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://hl7.org/fhir ../../input-cache/schemas/R5/fhir-single.xsd">
+  <a name="lives"> </a>
+  <h3>Lives sobre os Guias de Implementação</h3>
+  <p> Seguem as lives sobre os Guias de Implementação realizadas pelo Datasus. Essas transmissões
+    têm teor informativo e
+    abordam tanto o contexto negocial quanto técnico dos guias. </p>
+
+  <a name="live1"> </a>
+  <h4>
+    <a href="https://www.youtube.com/live/2Kfds2f05Gw?t=544">Live dos Guias de Implementação da RNDS - Aspectos Técnicos
+      (27/11/2026)</a>
+  </h4>
+  <p>A live técnica sobre os Guias de Implementação (Implementation Guides – IGs) da RNDS teve
+    como temática a disponibilização e utilização das especificações técnicas de interoperabilidade
+    baseadas no padrão
+    internacional HL7 FHIR R4. A iniciativa busca orientar os integradores quanto à compreensão dos
+    modelos
+    informacionais e computacionais, à utilização dos perfis, artefatos terminológicos, exemplos de
+    implementação e
+    pacotes FHIR, bem como à consulta das orientações técnicas para integração com a RNDS. A
+    disponibilização dos guias
+    representa um avanço na padronização, transparência e organização da documentação técnica,
+    facilitando o
+    desenvolvimento e a validação de sistemas, aprimorando o suporte aos integradores e contribuindo
+    para a expansão e
+    consolidação da interoperabilidade em saúde no SUS.</p>
+
+  <div>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/2Kfds2f05Gw?origin=https://fhir.saude.gov.br"
+      title="YouTube video player" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen">
+    </iframe>
+  </div>
+
+</div>

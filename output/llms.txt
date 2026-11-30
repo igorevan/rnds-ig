@@ -7,6 +7,7 @@
 * [Downloads](pt-BR/downloads.md)
 * [Suporte da RNDS](pt-BR/suporte.md)
 * [Feedback](pt-BR/forms.md)
+* [Lives](pt-BR/lives.md)
 * [Integração](pt-BR/integracao.md)
 * [Artefatos](pt-BR/artifacts.md)
 * [Histórico de mudanças](pt-BR/changes.md)
