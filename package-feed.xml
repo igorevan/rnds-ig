@@ -1,0 +1,29 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:fhir="http://hl7.org/fhir/feed" version="2.0">
+  <channel>
+    <title>Base Packages - RNDS</title>
+    <description>RNDS FHIR packages, published by the Brazilian Ministry of Health.</description>
+    <link>https://fhir.saude.gov.br/package-feed.xml</link>
+    <generator>HL7, Inc FHIR Publication tooling</generator>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <atom:link href="https://fhir.saude.gov.br/package-feed.xml" rel="self"
+      type="application/rss+xml" />
+    <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+    <language>pt-BR</language>
+    <ttl>600</ttl>
+    <item>
+      <title>br.gov.saude.rnds.fhir#1.0.0</title>
+      <description>
+        Release 1.0.0 of the RNDS Base Implementation Guide.
+      </description>
+      <link>https://fhir.saude.gov.br/package.tgz</link>
+      <guid isPermaLink="true">https://fhir.saude.gov.br/package.tgz</guid>
+      <dc:creator>Ministério da Saúde do Brasil</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <fhir:details>IG Publisher Version: 3.0.8</fhir:details>
+    </item>
+  </channel>
+</rss>
