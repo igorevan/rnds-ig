@@ -4,13 +4,13 @@
 
 * [Principal](index.md)
 * [Credenciamento](credenciamento.md)
+* [Histórico de mudanças](history.md)
 * [Downloads](downloads.md)
 * [Suporte da RNDS](suporte.md)
 * [Feedback](forms.md)
 * [Lives](lives.md)
 * [Integração](integracao.md)
 * [Artefatos](artifacts.md)
-* [Histórico de mudanças](changes.md)
 
 ## Resources
 
