@@ -51,7 +51,7 @@ Abaixo você encontra um material com o fluxo oficial para integração com a RN
 
 Consulte as orientações gerais e, em seguida, as especificações do modelo que será integrado.
 
-*  [Lives](lives.md): Lives com orientações técnicas e negociais sobre o RIA. 
+*  [Lives](lives.md): Lives sobre os Guias de Implementação da RNDS. 
 *  [Credenciamento](credenciamento.md): Saiba qual é o processo e requisitos a serem seguidos por um estabelecimento de saúde para a integração com a RNDS. 
 *  [Integração](integracao.md): Define as operações a serem atendidas para integração com a RNDS. 
 *  [ *CapabilityStatement* ](CapabilityStatement-CapabilityStatement-EHRServices.md): Capacidades/catálogo da API da RNDS 
