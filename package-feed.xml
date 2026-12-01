@@ -25,5 +25,83 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
       <fhir:details>IG Publisher Version: 3.0.8</fhir:details>
     </item>
+    <item>
+      <title>br.gov.saude.ria.fhir#1.0.0</title>
+      <description>
+        Release 1.0.0 of the RNDS RIA Implementation Guide.
+      </description>
+      <link>https://fhir.saude.gov.br/ria/package.tgz</link>
+      <guid isPermaLink="true">https://fhir.saude.gov.br/ria/package.tgz</guid>
+      <dc:creator>Ministério da Saúde do Brasil</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <fhir:details>IG Publisher Version: 3.0.8</fhir:details>
+    </item>
+    <item>
+      <title>br.gov.saude.rira.fhir#1.0.0</title>
+      <description>
+        Release 1.0.0 of the RNDS RIRA Implementation Guide.
+      </description>
+      <link>https://fhir.saude.gov.br/rira/package.tgz</link>
+      <guid isPermaLink="true">https://fhir.saude.gov.br/rira/package.tgz</guid>
+      <dc:creator>Ministério da Saúde do Brasil</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <fhir:details>IG Publisher Version: 3.0.8</fhir:details>
+    </item>
+    <item>
+      <title>br.gov.saude.rel.fhir#1.0.0</title>
+      <description>
+        Release 1.0.0 of the RNDS REL Implementation Guide.
+      </description>
+      <link>https://fhir.saude.gov.br/rel/package.tgz</link>
+      <guid isPermaLink="true">https://fhir.saude.gov.br/rel/package.tgz</guid>
+      <dc:creator>Ministério da Saúde do Brasil</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <fhir:details>IG Publisher Version: 3.0.8</fhir:details>
+    </item>
+    <item>
+      <title>br.gov.saude.rac.fhir#1.0.0</title>
+      <description>
+        Release 1.0.0 of the RNDS RAC Implementation Guide.
+      </description>
+      <link>https://fhir.saude.gov.br/rac/package.tgz</link>
+      <guid isPermaLink="true">https://fhir.saude.gov.br/rac/package.tgz</guid>
+      <dc:creator>Ministério da Saúde do Brasil</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <fhir:details>IG Publisher Version: 3.0.8</fhir:details>
+    </item>
+    <item>
+      <title>br.gov.saude.sa.fhir#1.0.0</title>
+      <description>
+        Release 1.0.0 of the RNDS SA Implementation Guide.
+      </description>
+      <link>https://fhir.saude.gov.br/sa/package.tgz</link>
+      <guid isPermaLink="true">https://fhir.saude.gov.br/sa/package.tgz</guid>
+      <dc:creator>Ministério da Saúde do Brasil</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <fhir:details>IG Publisher Version: 3.0.8</fhir:details>
+    </item>
+    <item>
+      <title>br.gov.saude.redfm.fhir#1.0.0</title>
+      <description>
+        Release 1.0.0 of the RNDS REDFM Implementation Guide.
+      </description>
+      <link>https://fhir.saude.gov.br/redfm/package.tgz</link>
+      <guid isPermaLink="true">https://fhir.saude.gov.br/redfm/package.tgz</guid>
+      <dc:creator>Ministério da Saúde do Brasil</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <fhir:details>IG Publisher Version: 3.0.8</fhir:details>
+    </item>
   </channel>
 </rss>
