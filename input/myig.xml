@@ -136,4 +136,22 @@
       <value value="http://www.saude.gov.br/fhir/r4" />
     </parameter>
   </definition>
+  <!-- <manifest>
+    <rendering value="http://fhir.saude.gov.br/" />
+    <resource>
+      <reference>
+        <reference value="CapabilityStatement/CapabilityStatement-EHRServices" />
+      </reference>
+    </resource>
+    <resource>
+      <reference>
+        <reference value="ValueSet/ValueSet-RNDSErros" />
+      </reference>
+    </resource>
+    <resource>
+      <reference>
+        <reference value="CodeSystem/CodeSystem-RNDSErros" />
+      </reference>
+    </resource>
+  </manifest> -->
 </ImplementationGuide>
