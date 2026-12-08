@@ -103,5 +103,18 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
       <fhir:details>IG Publisher Version: 3.0.8</fhir:details>
     </item>
+    <item>
+      <title>br.gov.saude.repm.fhir#1.0.0</title>
+      <description>
+        Release 1.0.0 of the RNDS REPM Implementation Guide.
+      </description>
+      <link>https://fhir.saude.gov.br/repm/package.tgz</link>
+      <guid isPermaLink="true">https://fhir.saude.gov.br/repm/package.tgz</guid>
+      <dc:creator>Ministério da Saúde do Brasil</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <fhir:details>IG Publisher Version: 3.0.8</fhir:details>
+    </item>
   </channel>
 </rss>
