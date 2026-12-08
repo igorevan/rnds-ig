@@ -1,8 +1,8 @@
 {
   "resourceType" : "Bundle",
-  "id" : "74b1ca32-c73b-466c-9dc2-e57d8bea63d0",
+  "id" : "606681ac-e8c0-4f7e-9cff-0c4bbdf641cf",
   "meta" : {
-    "lastUpdated" : "2026-12-07T10:24:11.583-03:00"
+    "lastUpdated" : "2026-12-08T10:29:06.248-03:00"
   },
   "type" : "collection",
   "entry" : [{
@@ -20,7 +20,7 @@
       "title" : "Mensagens e Erros da RNDS",
       "status" : "active",
       "experimental" : false,
-      "date" : "2026-12-07T10:24:11-03:00",
+      "date" : "2026-12-08T10:29:06-03:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -28,8 +28,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:668a0285-597d-41db-a6fa-4d3b88633e0b",
-        "timestamp" : "2026-12-07T10:25:12-03:00",
+        "identifier" : "urn:uuid:9959fcbb-9266-42c3-99d7-0f789fc29b16",
+        "timestamp" : "2026-12-08T10:30:09-03:00",
         "total" : 251,
         "offset" : 0,
         "parameter" : [{
@@ -1325,7 +1325,7 @@
       "title" : "Mensagens e Erros da RNDS",
       "status" : "active",
       "experimental" : false,
-      "date" : "2026-12-07T10:24:11-03:00",
+      "date" : "2026-12-08T10:29:06-03:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -1333,8 +1333,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:668a0285-597d-41db-a6fa-4d3b88633e0b",
-        "timestamp" : "2026-12-07T10:25:12-03:00",
+        "identifier" : "urn:uuid:9959fcbb-9266-42c3-99d7-0f789fc29b16",
+        "timestamp" : "2026-12-08T10:30:09-03:00",
         "total" : 251,
         "offset" : 0,
         "parameter" : [{

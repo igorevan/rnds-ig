@@ -34,6 +34,7 @@ Nesse contexto, os serviços de integração (*web services*) permitem o envio d
 | ` **REL** `Resultado de Exame Laboratorial | [Portaria GM/MS nº 8.276, de 29 de setembro de 2025](https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-8.276-de-29-de-setembro-de-2025-659605663) | ` [fhir.saude.gov.br/rel](https://fhir.saude.gov.br/rel/) ` |
 | ` **SA** `Sumário de Alta | [Portaria GM/MS nº 8.026, de 27 de agosto de 2025](https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-8.026-de-27-de-agosto-de-2025-651423099) | ` [fhir.saude.gov.br/sa](https://fhir.saude.gov.br/sa/) ` |
 | ` **REDFM** `Registro Eletrônico de Dispensação ou Fornecimento de Medicamentos | [Portaria GM/MS nº 6100, de 17 de Dezembro de 2024](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6100_18_12_2024.html) | ` [fhir.saude.gov.br/redfm](https://fhir.saude.gov.br/redfm/) ` |
+| ` **REPM** `Registro Eletrônico de Prescrição de Medicamentos | [Portaria GM/MS nº 6100, de 17 de Dezembro de 2024](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6100_18_12_2024.html) | ` [fhir.saude.gov.br/repm](https://fhir.saude.gov.br/repm/) ` |
 
 | | | |
 | :--- | :--- | :--- |

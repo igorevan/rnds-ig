@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="74b1ca32-c73b-466c-9dc2-e57d8bea63d0"/>
+  <id value="606681ac-e8c0-4f7e-9cff-0c4bbdf641cf"/>
   <meta>
-    <lastUpdated value="2026-12-07T10:24:11.583-03:00"/>
+    <lastUpdated value="2026-12-08T10:29:06.248-03:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -5323,7 +5323,7 @@
         <title value="Mensagens e Erros da RNDS"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-07T10:24:11-03:00"/>
+        <date value="2026-12-08T10:29:06-03:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -5331,8 +5331,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:668a0285-597d-41db-a6fa-4d3b88633e0b"/>
-          <timestamp value="2026-12-07T10:25:12-03:00"/>
+          <identifier value="urn:uuid:9959fcbb-9266-42c3-99d7-0f789fc29b16"/>
+          <timestamp value="2026-12-08T10:30:09-03:00"/>
           <total value="251"/>
           <offset value="0"/>
           <parameter>
@@ -11931,7 +11931,7 @@
         <title value="Mensagens e Erros da RNDS"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-12-07T10:24:11-03:00"/>
+        <date value="2026-12-08T10:29:06-03:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -11939,8 +11939,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:668a0285-597d-41db-a6fa-4d3b88633e0b"/>
-          <timestamp value="2026-12-07T10:25:12-03:00"/>
+          <identifier value="urn:uuid:9959fcbb-9266-42c3-99d7-0f789fc29b16"/>
+          <timestamp value="2026-12-08T10:30:09-03:00"/>
           <total value="251"/>
           <offset value="0"/>
           <parameter>

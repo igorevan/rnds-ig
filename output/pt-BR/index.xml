@@ -158,6 +158,20 @@
           </code>
         </td>
       </tr>
+      <tr>
+        <td><code>
+            <strong>REPM</strong>
+          </code><br />Registro Eletrônico de Prescrição de Medicamentos</td>
+        <td>
+          <a href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6100_18_12_2024.html">Portaria
+            GM/MS nº 6100, de 17 de Dezembro de 2024</a>
+        </td>
+        <td>
+          <code>
+            <a href="https://fhir.saude.gov.br/repm/">fhir.saude.gov.br/repm</a>
+          </code>
+        </td>
+      </tr>
     </tbody>
   </table>
 
