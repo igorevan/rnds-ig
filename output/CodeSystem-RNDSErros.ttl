@@ -19,7 +19,7 @@
   fhir:CodeSystem.title [ fhir:value "Catálogo de Mensagens e Erros da RNDS"] ;
   fhir:CodeSystem.status [ fhir:value "active"] ;
   fhir:CodeSystem.experimental [ fhir:value "false"^^xsd:boolean] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-09T09:37:59-03:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-09T10:46:52-03:00"^^xsd:dateTime] ;
   fhir:CodeSystem.publisher [ fhir:value "Ministério da Saúde do Brasil"] ;
   fhir:CodeSystem.contact [
      fhir:index 0 ;

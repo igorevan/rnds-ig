@@ -4,8 +4,6 @@
 %have an OID assigned%
 %A restrição falhou%
 %Esta propriedade tem apenas um código%
-%is not allowed%
-%The template provides a jekyll configuration file%
 
 # Outros erros
 The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide

@@ -1,10 +1,10 @@
 RNDSIG : Validation Results
 =========================================
 
-err = 0, warn = 53, info = 8, broken links = 7
+err = 0, warn = 0, info = 0, broken links = 0
 $--
 Generated $--. FHIR version $-- for br.gov.saude.rnds.fhir#$-- (canonical = https://fhir.saude.gov.br)
- Build Errors : 7 / 44 / 1
+ Build Errors : 0 / 0 / 0
  /home/igor/rnds-ig/input/myig : 0 / 0 / 2
  /home/igor/rnds-ig/input/resources/CapabilityStatement-EHRServices : 0 / 7 / 2
  /home/igor/rnds-ig/input/resources/CodeSystem-RNDSErros : 0 / 1 / 6
@@ -12,85 +12,17 @@ Generated $--. FHIR version $-- for br.gov.saude.rnds.fhir#$-- (canonical = http
 </table>
 
 == n/a ==
-WARNING: ImplementationGuide: The IG's repository has 9 scripts or programs in its root folder (/home/igor/rnds-ig): _build.bat, _build.sh, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh, genonce.sh. These are accepted for this IG, as recorded in /home/igor/.fhir/fhir-settings.json. Their content hasn't been checked. Note that in a future version of the IG Publisher, the ci-build will refuse to build an IG that has these, whatever you accept here
-INFORMATION: ImplementationGuide: The template provides a jekyll configuration file (template/config/_config.yml), which is ignored: the IG Publisher provides jekyll's configuration itself
-WARNING: /home/igor/rnds-ig/output/pt-BR/index.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/lives.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
-WARNING: /home/igor/rnds-ig/output/index.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
-WARNING: /home/igor/rnds-ig/output/lives.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
-WARNING: /home/igor/rnds-ig/output/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
-WARNING: /home/igor/rnds-ig/output/history.html: This IG generates a page named 'history.html'. That file name is reserved by the publication process, which replaces it with the directory of published versions when the IG is published, so the content generated here will be overwritten and lost. Rename the page to something else (e.g. test-history.html).
-WARNING: /home/igor/rnds-ig/output/pt-BR/CapabilityStatement-CapabilityStatement-EHRServices-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CapabilityStatement-CapabilityStatement-EHRServices.change.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CapabilityStatement-CapabilityStatement-EHRServices.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CapabilityStatement-CapabilityStatement-EHRServices.html#/html/body/div/div/div/div/div/table/tr/td/span/input: The event handler onchange="toggleChanges()" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CapabilityStatement-CapabilityStatement-EHRServices.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CapabilityStatement-CapabilityStatement-EHRServices.ttl.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CapabilityStatement-CapabilityStatement-EHRServices.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CodeSystem-RNDSErros-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CodeSystem-RNDSErros.change.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CodeSystem-RNDSErros.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CodeSystem-RNDSErros.html#/html/body/div/div/div/div/div/table/tr/td/span/input: The event handler onchange="toggleChanges()" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CodeSystem-RNDSErros.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CodeSystem-RNDSErros.ttl.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/CodeSystem-RNDSErros.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/ValueSet-RNDSErros-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/ValueSet-RNDSErros.change.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/ValueSet-RNDSErros.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/ValueSet-RNDSErros.html#/html/body/div/div/div/div/div/table/tr/td/span/input: The event handler onchange="toggleChanges()" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/ValueSet-RNDSErros.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/ValueSet-RNDSErros.ttl.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/ValueSet-RNDSErros.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/artifacts.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/credenciamento.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/downloads.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/forms.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/index.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/index.html#/html/body/div/div/div/div/div/table/tr/td/span/input: The event handler onchange="toggleChanges()" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 314, column 14: The link 'https://fhir.saude.gov.br/rira/' for "fhir.saude.gov.br/rira" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 328, column 14: The link 'https://fhir.saude.gov.br/ria/' for "fhir.saude.gov.br/ria" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 342, column 14: The link 'https://fhir.saude.gov.br/rac/' for "fhir.saude.gov.br/rac" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 356, column 14: The link 'https://fhir.saude.gov.br/rel/' for "fhir.saude.gov.br/rel" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 370, column 14: The link 'https://fhir.saude.gov.br/sa/' for "fhir.saude.gov.br/sa" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 386, column 14: The link 'https://fhir.saude.gov.br/redfm/' for "fhir.saude.gov.br/redfm" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 400, column 14: The link 'https://fhir.saude.gov.br/repm/' for "fhir.saude.gov.br/repm" cannot be resolved
-WARNING: /home/igor/rnds-ig/output/pt-BR/integracao.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/lives.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/suporte.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: /home/igor/rnds-ig/output/pt-BR/toc.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
-WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
-WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
-WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
 
 
 == input/myig.xml ==
-INFORMATION: Resource: The resource ImplementationGuide/br.gov.saude.rnds.fhir could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CapabilityStatement-EHRServices.json ==
-WARNING: CapabilityStatement/CapabilityStatement-EHRServices: CapabilityStatement.rest[0].resource[1].operation[0].definition: Não foi possível encontrar uma definição para o URL canónico 'https://ehr-services-hmg.saude.gov.br/1.15/api/fhir/r4/OperationDefinition/CodeSystem-t-lookup'
-WARNING: CapabilityStatement/CapabilityStatement-EHRServices: CapabilityStatement.rest[0].resource[2].operation[0].definition: Não foi possível encontrar uma definição para o URL canónico 'https://ehr-services-hmg.saude.gov.br/1.15/api/fhir/r4/OperationDefinition/Composition-i-document'
-WARNING: CapabilityStatement/CapabilityStatement-EHRServices: CapabilityStatement.rest[0].resource[4].profile: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRListaTimeline-1.0'
-WARNING: CapabilityStatement/CapabilityStatement-EHRServices: CapabilityStatement.rest[0].resource[7].profile: Não foi possível encontrar uma definição para o URL canónico 'http://rnds.saude.gov.br/fhir/r4/StructureDefinition/rnds-patient-1.0'
-WARNING: CapabilityStatement/CapabilityStatement-EHRServices: CapabilityStatement.rest[0].resource[8].profile: Não foi possível encontrar uma definição para o URL canónico 'http://rnds.saude.gov.br/fhir/r4/StructureDefinition/rnds-practitioner-1.0'
-WARNING: CapabilityStatement/CapabilityStatement-EHRServices: CapabilityStatement.rest[0].resource[9].profile: Não foi possível encontrar uma definição para o URL canónico 'http://rnds.saude.gov.br/fhir/r4/StructureDefinition/rnds-practitionerrole-1.0'
-WARNING: CapabilityStatement/CapabilityStatement-EHRServices: CapabilityStatement: A restrição falhou: cpb-0
-INFORMATION: Resource: The resource CapabilityStatement/CapabilityStatement-EHRServices could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-RNDSErros.json ==
-INFORMATION: CodeSystem/RNDSErros: CodeSystem.property[0]: Esta propriedade tem apenas um código ('mensagem') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
-INFORMATION: CodeSystem/RNDSErros: CodeSystem.property[1]: Esta propriedade tem apenas um código ('orientacao') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
-INFORMATION: CodeSystem/RNDSErros: CodeSystem.property[2]: Esta propriedade tem apenas um código ('tipoDocumento') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
-INFORMATION: CodeSystem/RNDSErros: CodeSystem.property[3]: Esta propriedade tem apenas um código ('situacaoDocumentada') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
-INFORMATION: CodeSystem/RNDSErros: CodeSystem.property[4]: Esta propriedade tem apenas um código ('grupo') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
-WARNING: Resource: The resource CodeSystem/RNDSErros should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-RNDSErros.json ==
-WARNING: Resource: The resource ValueSet/RNDSErros should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
