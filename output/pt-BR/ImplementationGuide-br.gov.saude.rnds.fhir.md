@@ -1,4 +1,4 @@
-# Resource Guia de Implementação da Rede Nacional de Dados em Saúde (RNDS)
+# Resource Guia de Implementação Base da Rede Nacional de Dados em Saúde (RNDS)
 
 
 
@@ -12,10 +12,10 @@
   "url" : "https://fhir.saude.gov.br/ImplementationGuide/br.gov.saude.rnds.fhir",
   "version" : "1.0.0",
   "name" : "RNDSIG",
-  "title" : "Guia de Implementação da Rede Nacional de Dados em Saúde (RNDS)",
+  "title" : "Guia de Implementação Base da Rede Nacional de Dados em Saúde (RNDS)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-09T10:46:52-03:00",
+  "date" : "2026-12-09T12:08:11-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -28,7 +28,7 @@
       "value" : "cgiis.datasus@saude.gov.br"
     }]
   }],
-  "description" : "Guia de Implementação da Rede Nacional de Dados em Saúde (RNDS)",
+  "description" : "Guia de Implementação Base da Rede Nacional de Dados em Saúde (RNDS)",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

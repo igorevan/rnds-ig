@@ -1,4 +1,4 @@
-# Mensagens e Erros da RNDS - Guia de Implementação da Rede Nacional de Dados em Saúde (RNDS) v1.0.0
+# Mensagens e Erros da RNDS - Guia de Implementação Base da Rede Nacional de Dados em Saúde (RNDS) v1.0.0
 
 ## ValueSet: Mensagens e Erros da RNDS 
 
@@ -31,7 +31,7 @@ Este conjunto de valores não é utilizado aqui; pode ser utilizado noutro local
   "title" : "Mensagens e Erros da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-09T10:46:52-03:00",
+  "date" : "2026-12-09T12:08:11-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
