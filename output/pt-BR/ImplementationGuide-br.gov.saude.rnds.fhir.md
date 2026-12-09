@@ -15,7 +15,7 @@
   "title" : "Guia de Implementação Base da Rede Nacional de Dados em Saúde (RNDS)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-09T12:08:11-03:00",
+  "date" : "2026-12-09T14:45:39-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -535,10 +535,6 @@
     {
       "code" : "path-resource",
       "value" : "fsh-generated/resources"
-    },
-    {
-      "code" : "path-pages",
-      "value" : "template/config"
     },
     {
       "code" : "path-pages",

@@ -12,9 +12,9 @@ window.artifactsTableData = {
       "headingsNone":  "Nenhum"
     },
     "groupDescriptions": {
-      "-dyn-capabilitystatement": "<p>Os artefatos seguintes definem as capacidades específicas que se espera que os diferentes tipos de sistemas tenham para estarem em conformidade com este guia de implementação.  Espera-se que os sistemas que estão em conformidade com este guia de implementação declarem conformidade com uma ou mais das seguintes declarações de capacidade.</p>\n"
-      ,"-term-valueset": "<p>Definem os conjuntos de códigos utilizados pelos sistemas conformes com o presente guia de implementação.</p>\n"
-      ,"-term-codesystem": "<p>Definem os novos sistemas de códigos utilizados pelos sistemas em conformidade com o presente guia de implementação.</p>\n"
+      "-dyn-capabilitystatement": "Os artefatos seguintes definem as capacidades específicas que se espera que os diferentes tipos de sistemas tenham para estarem em conformidade com este guia de implementação.  Espera-se que os sistemas que estão em conformidade com este guia de implementação declarem conformidade com uma ou mais das seguintes declarações de capacidade."
+      ,"-term-valueset": "Definem os conjuntos de códigos utilizados pelos sistemas conformes com o presente guia de implementação."
+      ,"-term-codesystem": "Definem os novos sistemas de códigos utilizados pelos sistemas em conformidade com o presente guia de implementação."
     },
     "rows": [
       { "p":1, "gid":"-dyn-capabilitystatement", "g":"Comportamento: Declarações de capacidade", "n":"CapabilityStatement do EHR-Services da RNDS", "i":"CapabilityStatement-EHRServices", "t":"CapabilityStatement", "u":"CapabilityStatement-CapabilityStatement-EHRServices.html", "r":"CapabilityStatement/CapabilityStatement-EHRServices", "d":"<p>CapabilityStatement do EHR-Services da RNDS</p>" },

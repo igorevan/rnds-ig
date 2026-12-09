@@ -6,15 +6,15 @@
   "status" : "active",
   "package-id" : "br.gov.saude.rnds.fhir",
   "ig-ver" : "1.0.0",
-  "date" : "Wed, 09 Dec, 2026 12:08:11 -0300",
-  "dateISO8601" : "2026-12-09T12:08:11-03:00",
+  "date" : "Wed, 09 Dec, 2026 14:45:39 -0300",
+  "dateISO8601" : "2026-12-09T14:45:39-03:00",
   "errs" : 0,
   "warnings" : 0,
   "hints" : 0,
   "broken-links" : 0,
   "suppressed-hints" : 14,
-  "suppressed-warnings" : 15,
+  "suppressed-warnings" : 23,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 1712304824
+  "maxMemory" : 1208794112
 }
