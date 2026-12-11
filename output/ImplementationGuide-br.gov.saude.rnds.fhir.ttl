@@ -19,7 +19,7 @@
   fhir:ImplementationGuide.title [ fhir:value "Guia de Implementação Base da Rede Nacional de Dados em Saúde (RNDS)"] ;
   fhir:ImplementationGuide.status [ fhir:value "active"] ;
   fhir:ImplementationGuide.experimental [ fhir:value "false"^^xsd:boolean] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-12-09T14:45:39-03:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-11T10:39:57-03:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "Ministério da Saúde do Brasil"] ;
   fhir:ImplementationGuide.contact [
      fhir:index 0 ;
@@ -495,41 +495,46 @@
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
          fhir:index 1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "abstract.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Abstract" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index 2 ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "lives.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Lives" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
-         fhir:index 2 ;
+         fhir:index 3 ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "credenciamento.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Credenciamento" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
-         fhir:index 3 ;
+         fhir:index 4 ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "integracao.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Integração" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
-         fhir:index 4 ;
+         fhir:index 5 ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "artifacts.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Artefatos" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
-         fhir:index 5 ;
+         fhir:index 6 ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "history.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Histórico de mudanças" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
-         fhir:index 6 ;
+         fhir:index 7 ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "downloads.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Downloads" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
-         fhir:index 7 ;
+         fhir:index 8 ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "forms.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Feedback" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
        ], [
-         fhir:index 8 ;
+         fhir:index 9 ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "suporte.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Suporte da RNDS" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]

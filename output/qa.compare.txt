@@ -20,13 +20,13 @@ WARNING: /home/igor/rnds-ig/output/index.xml#/div: The element 'style' is not al
 WARNING: /home/igor/rnds-ig/output/lives.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
 WARNING: /home/igor/rnds-ig/output/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
 WARNING: /home/igor/rnds-ig/output/history.html: This IG generates a page named 'history.html'. That file name is reserved by the publication process, which replaces it with the directory of published versions when the IG is published, so the content generated here will be overwritten and lost. Rename the page to something else (e.g. test-history.html).
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 315, column 14: The link 'https://fhir.saude.gov.br/rira/' for "fhir.saude.gov.br/rira" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 329, column 14: The link 'https://fhir.saude.gov.br/ria/' for "fhir.saude.gov.br/ria" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 343, column 14: The link 'https://fhir.saude.gov.br/rac/' for "fhir.saude.gov.br/rac" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 357, column 14: The link 'https://fhir.saude.gov.br/rel/' for "fhir.saude.gov.br/rel" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 371, column 14: The link 'https://fhir.saude.gov.br/sa/' for "fhir.saude.gov.br/sa" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 387, column 14: The link 'https://fhir.saude.gov.br/redfm/' for "fhir.saude.gov.br/redfm" cannot be resolved
-ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 401, column 14: The link 'https://fhir.saude.gov.br/repm/' for "fhir.saude.gov.br/repm" cannot be resolved
+ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 324, column 14: The link 'https://fhir.saude.gov.br/rira/' for "fhir.saude.gov.br/rira" cannot be resolved
+ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 338, column 14: The link 'https://fhir.saude.gov.br/ria/' for "fhir.saude.gov.br/ria" cannot be resolved
+ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 353, column 14: The link 'https://fhir.saude.gov.br/rac/' for "fhir.saude.gov.br/rac" cannot be resolved
+ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 368, column 14: The link 'https://fhir.saude.gov.br/rel/' for "fhir.saude.gov.br/rel" cannot be resolved
+ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 383, column 14: The link 'https://fhir.saude.gov.br/sa/' for "fhir.saude.gov.br/sa" cannot be resolved
+ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 398, column 14: The link 'https://fhir.saude.gov.br/redfm/' for "fhir.saude.gov.br/redfm" cannot be resolved
+ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 413, column 14: The link 'https://fhir.saude.gov.br/repm/' for "fhir.saude.gov.br/repm" cannot be resolved
 WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide

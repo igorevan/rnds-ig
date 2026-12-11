@@ -89,6 +89,11 @@
     <a href="index.html">Principal</a>
   </li>
   <li>
+    <a href="abstract.html">
+      <i>Abstract</i>
+    </a>
+  </li>
+  <li>
     <a href="lives.html">Lives</a>
   </li>
   <li>
@@ -154,7 +159,7 @@
 
             <a href="#bottom">fim</a>
 
-          | <a href="lives.html">seguinte &gt;</a>
+          | <a href="abstract.html">seguinte &gt;</a>
 
           </span>
 
@@ -213,7 +218,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           
 
             a partir de 
-2026-12-09
+2026-12-11
 
           
         
@@ -236,15 +241,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <a name="intro">  </a>
   <h3>Introdução</h3>
   <p> Este Guia de Implementação (IG) reúne as orientações gerais para a integração de sistemas de
-    informação com a <a href="https://www.gov.br/saude/pt-br/composicao/seidigi/rnds">Rede
-      Nacional de Dados em Saúde (RNDS)</a> e apresenta os guias específicos dos modelos
-    disponíveis. Destina-se a Estados, Municípios, Distrito Federal, estabelecimentos de saúde e
-    empresas que desenvolvem soluções de tecnologia da informação em saúde. </p>
+    informação com a <a href="https://www.gov.br/saude/pt-br/composicao/seidigi/rnds">Rede Nacional de
+      Dados em Saúde (RNDS)</a> e apresenta os guias específicos dos modelos disponíveis. Destina-se a
+    Estados, Municípios, Distrito Federal, estabelecimentos de saúde e empresas que desenvolvem
+    soluções de tecnologia da informação em saúde. </p>
   <p> Neste guia, os integradores encontram orientações sobre credenciamento e utilização dos
     serviços (<i>web services</i>) da RNDS. Nos guias de cada modelo, encontram-se as especificações
-    para a estruturação das informações conforme o padrão <a href="https://hl7.org/fhir/R4/">HL7
-      FHIR versão R4</a>. As orientações gerais de integração e as especificações do modelo
-    escolhido devem ser consultadas em conjunto. </p>
+    para a estruturação das informações conforme o padrão <a href="https://hl7.org/fhir/R4/">HL7 FHIR
+      versão R4</a>. As orientações gerais de integração e as especificações do modelo escolhido devem
+    ser consultadas em conjunto. </p>
   <p>
     <code>
       <a href="#modelos">Consultar os modelos e seus guias</a>
@@ -258,16 +263,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <h3>Contextualização</h3>
 
   <p>A Rede Nacional de Dados em Saúde (RNDS), instituída pela <a href="https://www.in.gov.br/en/web/dou/-/portaria-n-1.434-de-28-de-maio-de-2020-259143327">Portaria
-      GM/MS nº
-      1.434</a>, de 28 de maio de 2020, e posteriormente disciplinada pelo <a href="https://www.in.gov.br/en/web/dou/-/decreto-n-12.560-de-23-de-julho-de-2025-643871577">Decreto
-      nº 12.560, de
-      23 de julho de 2025</a>, é a plataforma nacional de interoperabilidade do ecossistema de dados
-    do Sistema Único de Saúde (SUS), alinhada à <a href="https://bvsms.saude.gov.br/bvs/publicacoes/estrategia_saude_digital_Brasil.pdf">Estratégia
-      de Saúde Digital para o Brasil</a>, destinada à integração e ao compartilhamento seguro e
+      GM/MS nº 1.434
+    </a>, de 28 de maio de 2020, e posteriormente disciplinada pelo <a href="https://www.in.gov.br/en/web/dou/-/decreto-n-12.560-de-23-de-julho-de-2025-643871577">Decreto
+      nº 12.560, de 23 de julho de 2025
+    </a>, é a plataforma nacional de interoperabilidade do
+    ecossistema de dados do Sistema Único de Saúde (SUS), alinhada à <a href="https://bvsms.saude.gov.br/bvs/publicacoes/estrategia_saude_digital_Brasil.pdf">Estratégia
+      de Saúde Digital para o Brasil
+    </a>, destinada à integração e ao compartilhamento seguro e
     padronizado de informações em saúde.</p>
   <p>A RNDS contribui para a continuidade do cuidado, a vigilância e a gestão em saúde, observando
     os requisitos de segurança, privacidade e integridade dos dados. As informações compartilhadas
-    podem ser disponibilizadas por meio das Plataformas SUS Digital, incluindo o <a href="https://www.gov.br/saude/pt-br/composicao/seidigi/meu-sus-digital">Meu SUS Digital</a>,
+    podem ser disponibilizadas por meio das Plataformas SUS Digital, incluindo o <a href="https://www.gov.br/saude/pt-br/composicao/seidigi/meu-sus-digital">Meu SUS Digital
+    </a>,
     observadas as regras de acesso e de proteção de dados pessoais.</p>
   <p>Nesse contexto, os serviços de integração (<i>web services</i>) permitem o envio dos registros
     à RNDS, conforme os modelos informacionais e computacionais e as especificações técnicas
@@ -277,15 +284,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <h3>Interoperabilidade</h3>
   <p> Para garantir a interoperabilidade entre as aplicações de Saúde Digital, em especial
     Prontuário(s) Eletrônico(s) do Paciente, portais e aplicações (<i>web e mobile</i>), a troca de
-    informações ocorre por meio de serviços (<i>web services</i>) <a href="https://pt.wikipedia.org/wiki/REST">RESTful</a>, desenvolvidos de acordo com o padrão <a href="https://hl7.org/fhir/R4/">FHIR R4</a>. </p>
+    informações ocorre por meio de serviços (<i>web services</i>) <a href="https://pt.wikipedia.org/wiki/REST">RESTful
+    </a>, desenvolvidos de acordo com o
+    padrão <a href="https://hl7.org/fhir/R4/">FHIR R4
+    </a>. </p>
 
   <a name="modelos" id="modelos">  </a>
   <h3>Modelos disponíveis e Guias de Implementação</h3>
-  <p>
-    Selecione o modelo correspondente às informações que deseja compartilhar com a RNDS.
-    Cada link direciona para o respectivo Guia de Implementação, que deve ser consultado
-    para conhecer os perfis FHIR, as terminologias, as regras e os exemplos aplicáveis ao modelo.
-  </p>
+  <p> Selecione o modelo correspondente às informações que deseja compartilhar com a RNDS. Cada link
+    direciona para o respectivo Guia de Implementação, que deve ser consultado para conhecer os perfis
+    FHIR, as terminologias, as regras e os exemplos aplicáveis ao modelo. </p>
 
   <table style="width: 100%;" class="grid">
     <caption>Guias de Implementação dos modelos da RNDS</caption>
@@ -303,10 +311,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           </code><br/>Registro de Regulação Assistencial</td>
         <td>
           <a href="https://www.in.gov.br/en/web/dou/-/portaria-conjunta-saes/seidigi-n-3-de-18-de-abril-de-2023-478301026">Portaria
-            Conjunta SAES/SEIDIGI nº 3, de 18 de abril de 2023</a>
+            Conjunta SAES/SEIDIGI nº 3, de 18 de abril de 2023
+          </a>
         </td>
         <td>
-          <code><a name="l536">​</a>
+          <code><a name="l545">​</a>
             <a href="https://fhir.saude.gov.br/rira/">fhir.saude.gov.br/rira</a>
           </code>
         </td>
@@ -320,7 +329,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             SAES/SVSA/SEIDIGI nº 25, de 27 de novembro de 2023</a>
         </td>
         <td>
-          <code><a name="l563">​</a>
+          <code><a name="l572">​</a>
             <a href="https://fhir.saude.gov.br/ria/">fhir.saude.gov.br/ria</a>
           </code>
         </td>
@@ -331,10 +340,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           </code><br/>Registro de Atendimento Clínico</td>
         <td>
           <a href="https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-8.347-de-8-de-outubro-de-2025-661591512">Portaria
-            GM/MS nº 8.347, de 8 de outubro de 2025</a>
+            GM/MS nº 8.347, de 8 de outubro de 2025
+          </a>
         </td>
         <td>
-          <code><a name="l590">​</a>
+          <code><a name="l599">​</a>
             <a href="https://fhir.saude.gov.br/rac/">fhir.saude.gov.br/rac</a>
           </code>
         </td>
@@ -345,10 +355,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           </code><br/>Resultado de Exame Laboratorial</td>
         <td>
           <a href="https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-8.276-de-29-de-setembro-de-2025-659605663">Portaria
-            GM/MS nº 8.276, de 29 de setembro de 2025</a>
+            GM/MS nº 8.276, de 29 de setembro de 2025
+          </a>
         </td>
         <td>
-          <code><a name="l617">​</a>
+          <code><a name="l626">​</a>
             <a href="https://fhir.saude.gov.br/rel/">fhir.saude.gov.br/rel</a>
           </code>
         </td>
@@ -359,10 +370,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           </code><br/>Sumário de Alta</td>
         <td>
           <a href="https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-8.026-de-27-de-agosto-de-2025-651423099">Portaria
-            GM/MS nº 8.026, de 27 de agosto de 2025</a>
+            GM/MS nº 8.026, de 27 de agosto de 2025
+          </a>
         </td>
         <td>
-          <code><a name="l644">​</a>
+          <code><a name="l653">​</a>
             <a href="https://fhir.saude.gov.br/sa/">fhir.saude.gov.br/sa</a>
           </code>
         </td>
@@ -374,11 +386,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           Fornecimento de Medicamentos</td>
         <td>
           <a href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6100_18_12_2024.html">Portaria
-            GM/MS nº 6100,
-            de 17 de Dezembro de 2024</a>
+            GM/MS nº 6100, de 17 de Dezembro de 2024</a>
         </td>
         <td>
-          <code><a name="l671">​</a>
+          <code><a name="l680">​</a>
             <a href="https://fhir.saude.gov.br/redfm/">fhir.saude.gov.br/redfm</a>
           </code>
         </td>
@@ -386,20 +397,20 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <tr>
         <td><code>
             <strong>REPM</strong>
-          </code><br/>Registro Eletrônico de Prescrição de Medicamentos</td>
+          </code><br/>Registro Eletrônico de Prescrição de
+          Medicamentos</td>
         <td>
           <a href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt6100_18_12_2024.html">Portaria
             GM/MS nº 6100, de 17 de Dezembro de 2024</a>
         </td>
         <td>
-          <code><a name="l698">​</a>
+          <code><a name="l707">​</a>
             <a href="https://fhir.saude.gov.br/repm/">fhir.saude.gov.br/repm</a>
           </code>
         </td>
       </tr>
     </tbody>
   </table>
-
   <table style="width: 100%;" class="grid">
     <caption>Outras plataformas e links importantes</caption>
     <thead>
@@ -445,8 +456,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
         <td>IG das Terminologias utilizadas pela RNDS</td>
         <td>
           <code>
-            <a href="https://terminologia.saude.gov.br/fhir/">
-              terminologia.saude.gov.br/fhir</a>
+            <a href="https://terminologia.saude.gov.br/fhir/"> terminologia.saude.gov.br/fhir</a>
           </code>
         </td>
       </tr>
@@ -456,8 +466,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             <strong>IPS Brasil</strong>
           </code>
         </td>
-        <td>IG do Sumário Internacional do Paciente do Brasil (International Patient Summary -
-          IPS)</td>
+        <td>IG do Sumário Internacional do Paciente do Brasil (International Patient Summary - IPS)</td>
         <td>
           <code>
             <a href="https://hl7.org.br/fhir/ips/">hl7.org.br/fhir/ips</a>
@@ -470,8 +479,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             <strong>BRCore</strong>
           </code>
         </td>
-        <td>IG do núcleo de implementação do padrão HL7 FHIR adaptado ao contexto brasileiro
-        </td>
+        <td>IG do núcleo de implementação do padrão HL7 FHIR adaptado ao contexto brasileiro </td>
         <td>
           <code>
             <a href="https://hl7.org.br/fhir/core/">hl7.org.br/fhir/core</a>
@@ -480,15 +488,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       </tr>
     </tbody>
   </table>
-
   <a name="flow" id="flow">  </a>
   <h3>Fluxo para Integração com a RNDS</h3>
   <p>Abaixo você encontra um material com o fluxo oficial para integração com a RNDS.</p>
 
   <svg xml:lang="pt-BR" role="img" viewBox="0 180 1600 2250" aria-labelledby="title desc" width="100%" preserveAspectRatio="xMidYMin meet" style="display:block;width:100%;max-width:100%;height:auto;" lang="pt-BR" height="auto">
     <title id="title">Fluxograma de Integração com a RNDS</title>
-    <desc id="desc">Fluxograma com três fases: preparação, homologação e produção. Inclui decisões sobre a liberação de
-      credenciais e o sucesso dos testes, com retornos para acompanhamento e correção. Os blocos do Portal de Serviços e
+    <desc id="desc">Fluxograma com três fases: preparação, homologação e produção. Inclui decisões
+      sobre a liberação de
+      credenciais e o sucesso dos testes, com retornos para acompanhamento e correção. Os blocos do
+      Portal de Serviços e
       da Central de Atendimento possuem links clicáveis.</desc>
     <defs>
       <marker refX="9" refY="5" viewBox="0 0 10 10" orient="auto-start-reverse" markerHeight="9" markerWidth="9" id="arrow">
@@ -536,10 +545,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <title>Acessar o Portal de Serviços do DATASUS</title>
       <g id="acessar-portal">
         <rect rx="8" x="600" width="640" y="320" stroke-width="1.7" fill="#EAF2FB" stroke="#1865AC" height="100"></rect>
-        <text font-weight="700" text-anchor="middle" x="920" y="355" font-size="25" fill="#18344F">Acessar o Portal de
+        <text font-weight="700" text-anchor="middle" x="920" y="355" font-size="25" fill="#18344F">Acessar
+          o Portal de
           Serviços</text>
       </g>
-      <text font-weight="700" text-anchor="middle" x="920" y="390" font-size="21" fill="#1865AC" class="link-text">https://servicos-datasus.saude.gov.br/</text>
+      <text font-weight="700" text-anchor="middle" x="920" y="390" font-size="21" fill="#1865AC" class="link-text">https://servicos-datasus.saude.gov.br/
+      </text>
       <g stroke-linejoin="round" stroke-width="1.8" fill="none" stroke="#1865AC" stroke-linecap="round">
         <path d="M1200 338h10v10m0-10L1197 351"></path>
         <path d="M1195 342h-3v15h15v-3"></path>
@@ -548,49 +559,61 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <path marker-end="url(#arrow)" d="M920 420V454" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <g id="selecionar-portfolio">
       <rect rx="8" x="600" width="640" y="454" stroke-width="1.7" fill="#FFFFFF" stroke="#1865AC" height="80"></rect>
-      <text font-weight="700" text-anchor="middle" x="920" y="487" font-size="25" fill="#18344F">Selecionar o portfólio
+      <text font-weight="700" text-anchor="middle" x="920" y="487" font-size="25" fill="#18344F">Selecionar
+        o portfólio
         do serviço</text>
-      <text font-weight="400" text-anchor="middle" x="920" y="518" font-size="21" fill="#496077">No menu principal do
+      <text font-weight="400" text-anchor="middle" x="920" y="518" font-size="21" fill="#496077">No
+        menu principal do
         Portal de Serviços.</text>
     </g>
     <path marker-end="url(#arrow)" d="M920 534V620" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <g id="solicitar-homologacao">
       <rect rx="8" x="600" width="640" y="620" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87" height="88"></rect>
-      <text font-weight="700" text-anchor="middle" x="920" y="653" font-size="25" fill="#18344F">Solicitar acesso para
+      <text font-weight="700" text-anchor="middle" x="920" y="653" font-size="25" fill="#18344F">Solicitar
+        acesso para
         homologação</text>
-      <text font-weight="400" text-anchor="middle" x="920" y="684" font-size="21" fill="#496077">Validar parâmetros de
+      <text font-weight="400" text-anchor="middle" x="920" y="684" font-size="21" fill="#496077">Validar
+        parâmetros de
         entrada e saída e regras negociais.</text>
     </g>
     <path marker-end="url(#arrow)" d="M920 708V752" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <g id="acompanhar-homologacao">
       <rect rx="8" x="600" width="640" y="752" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87" height="88"></rect>
-      <text font-weight="700" text-anchor="middle" x="920" y="785" font-size="25" fill="#18344F">Acompanhar a
+      <text font-weight="700" text-anchor="middle" x="920" y="785" font-size="25" fill="#18344F">Acompanhar
+        a
         solicitação</text>
-      <text font-weight="400" text-anchor="middle" x="920" y="816" font-size="21" fill="#496077">Portal de Serviços →
+      <text font-weight="400" text-anchor="middle" x="920" y="816" font-size="21" fill="#496077">Portal
+        de Serviços →
         Solicitações</text>
     </g>
     <path marker-end="url(#arrow)" d="M920 840V872" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <g id="decisao-homologacao">
       <path d="M920 872L1115 950 920 1028 725 950Z" stroke-width="1.9" fill="#FFF8E8" stroke="#AF8332"></path>
-      <text font-weight="700" text-anchor="middle" x="920" y="928" font-size="23" fill="#674D1E">Credencial de</text>
+      <text font-weight="700" text-anchor="middle" x="920" y="928" font-size="23" fill="#674D1E">Credencial
+        de</text>
       <text font-weight="700" text-anchor="middle" x="920" y="958" font-size="23" fill="#674D1E">homologação</text>
       <text font-weight="700" text-anchor="middle" x="920" y="988" font-size="23" fill="#674D1E">liberada?</text>
     </g>
     <rect rx="8" x="150" width="400" y="906" stroke-width="1.7" fill="#F7F9FC" stroke="#90A4B8" height="88"></rect>
-    <text font-weight="400" text-anchor="middle" x="350" y="941" font-size="22" fill="#18344F">Acompanhar a análise
+    <text font-weight="400" text-anchor="middle" x="350" y="941" font-size="22" fill="#18344F">Acompanhar
+      a análise
       e</text>
-    <text font-weight="400" text-anchor="middle" x="350" y="971" font-size="22" fill="#18344F">tratar pendências, se
+    <text font-weight="400" text-anchor="middle" x="350" y="971" font-size="22" fill="#18344F">tratar
+      pendências, se
       houver</text>
     <path marker-end="url(#return-arrow)" d="M725 950H550" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
-    <text font-weight="700" text-anchor="middle" x="638" y="936" font-size="20" fill="#6B7889">Ainda não</text>
+    <text font-weight="700" text-anchor="middle" x="638" y="936" font-size="20" fill="#6B7889">Ainda
+      não</text>
     <path marker-end="url(#return-arrow)" d="M150 950H110V796H600" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <path marker-end="url(#arrow)" d="M920 1028V1072" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <text font-weight="700" text-anchor="start" x="949" y="1057" font-size="20" fill="#097E87">Sim</text>
     <g id="executar-testes">
       <rect rx="8" x="600" width="640" y="1072" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87" height="88"></rect>
-      <text font-weight="700" text-anchor="middle" x="920" y="1105" font-size="25" fill="#18344F">Realizar os testes de
+      <text font-weight="700" text-anchor="middle" x="920" y="1105" font-size="25" fill="#18344F">Realizar
+        os testes de
         integração</text>
-      <text font-weight="400" text-anchor="middle" x="920" y="1136" font-size="21" fill="#496077">Utilizar a credencial
+      <text font-weight="400" text-anchor="middle" x="920" y="1136" font-size="21" fill="#496077">Utilizar
+        a credencial
         no ambiente de homologação.</text>
     </g>
     <path marker-end="url(#arrow)" d="M920 1160V1192" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
@@ -598,12 +621,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <path d="M920 1192L1115 1270 920 1348 725 1270Z" stroke-width="1.9" fill="#FFF8E8" stroke="#AF8332"></path>
       <text font-weight="700" text-anchor="middle" x="920" y="1263" font-size="23" fill="#674D1E">Testes
         concluídos</text>
-      <text font-weight="700" text-anchor="middle" x="920" y="1293" font-size="23" fill="#674D1E">com sucesso?</text>
+      <text font-weight="700" text-anchor="middle" x="920" y="1293" font-size="23" fill="#674D1E">com
+        sucesso?</text>
     </g>
     <rect rx="8" x="150" width="400" y="1226" stroke-width="1.7" fill="#F7F9FC" stroke="#90A4B8" height="88"></rect>
-    <text font-weight="400" text-anchor="middle" x="350" y="1261" font-size="22" fill="#18344F">Corrigir a
+    <text font-weight="400" text-anchor="middle" x="350" y="1261" font-size="22" fill="#18344F">Corrigir
+      a
       implementação</text>
-    <text font-weight="400" text-anchor="middle" x="350" y="1291" font-size="22" fill="#18344F">e preparar novos
+    <text font-weight="400" text-anchor="middle" x="350" y="1291" font-size="22" fill="#18344F">e
+      preparar novos
       testes</text>
     <path marker-end="url(#return-arrow)" d="M725 1270H550" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <text font-weight="700" text-anchor="middle" x="638" y="1256" font-size="20" fill="#6B7889">Não</text>
@@ -612,49 +638,61 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <text font-weight="700" text-anchor="start" x="949" y="1377" font-size="20" fill="#097E87">Sim</text>
     <g id="salvar-evidencias">
       <path d="M600 1392H1240V1482Q1080 1502 920 1482T600 1482Z" stroke-width="1.7" fill="#FFFFFF" stroke="#097E87"></path>
-      <text font-weight="700" text-anchor="middle" x="920" y="1424" font-size="25" fill="#18344F">Salvar as evidências
+      <text font-weight="700" text-anchor="middle" x="920" y="1424" font-size="25" fill="#18344F">Salvar
+        as evidências
         dos testes</text>
-      <text font-weight="400" text-anchor="middle" x="920" y="1452" font-size="21" fill="#496077">Arquivos ou capturas
+      <text font-weight="400" text-anchor="middle" x="920" y="1452" font-size="21" fill="#496077">Arquivos
+        ou capturas
         de tela • PDF ou PNG • Até 10 MB</text>
     </g>
     <path marker-end="url(#arrow)" d="M920 1483V1560" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <g id="solicitar-producao">
       <rect rx="8" x="600" width="640" y="1560" stroke-width="1.7" fill="#FFFFFF" stroke="#1865AC" height="88"></rect>
-      <text font-weight="700" text-anchor="middle" x="920" y="1593" font-size="25" fill="#18344F">Solicitar acesso para
+      <text font-weight="700" text-anchor="middle" x="920" y="1593" font-size="25" fill="#18344F">Solicitar
+        acesso para
         produção</text>
-      <text font-weight="400" text-anchor="middle" x="920" y="1624" font-size="21" fill="#496077">Apresentar as
+      <text font-weight="400" text-anchor="middle" x="920" y="1624" font-size="21" fill="#496077">Apresentar
+        as
         evidências no Portal de Serviços.</text>
     </g>
     <path marker-end="url(#arrow)" d="M920 1648V1692" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <g id="acompanhar-producao">
       <rect rx="8" x="600" width="640" y="1692" stroke-width="1.7" fill="#FFFFFF" stroke="#1865AC" height="88"></rect>
-      <text font-weight="700" text-anchor="middle" x="920" y="1725" font-size="25" fill="#18344F">Acompanhar a
+      <text font-weight="700" text-anchor="middle" x="920" y="1725" font-size="25" fill="#18344F">Acompanhar
+        a
         solicitação</text>
-      <text font-weight="400" text-anchor="middle" x="920" y="1756" font-size="21" fill="#496077">Gerenciar Credenciais
+      <text font-weight="400" text-anchor="middle" x="920" y="1756" font-size="21" fill="#496077">Gerenciar
+        Credenciais
         → Em análise para produção</text>
     </g>
     <path marker-end="url(#arrow)" d="M920 1780V1812" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <g id="decisao-producao">
       <path d="M920 1812L1115 1890 920 1968 725 1890Z" stroke-width="1.9" fill="#FFF8E8" stroke="#AF8332"></path>
-      <text font-weight="700" text-anchor="middle" x="920" y="1868" font-size="23" fill="#674D1E">Credencial de</text>
+      <text font-weight="700" text-anchor="middle" x="920" y="1868" font-size="23" fill="#674D1E">Credencial
+        de</text>
       <text font-weight="700" text-anchor="middle" x="920" y="1898" font-size="23" fill="#674D1E">produção</text>
       <text font-weight="700" text-anchor="middle" x="920" y="1928" font-size="23" fill="#674D1E">liberada?</text>
     </g>
     <rect rx="8" x="150" width="400" y="1846" stroke-width="1.7" fill="#F7F9FC" stroke="#90A4B8" height="88"></rect>
-    <text font-weight="400" text-anchor="middle" x="350" y="1881" font-size="22" fill="#18344F">Acompanhar a análise
+    <text font-weight="400" text-anchor="middle" x="350" y="1881" font-size="22" fill="#18344F">Acompanhar
+      a análise
       e</text>
-    <text font-weight="400" text-anchor="middle" x="350" y="1911" font-size="22" fill="#18344F">tratar pendências, se
+    <text font-weight="400" text-anchor="middle" x="350" y="1911" font-size="22" fill="#18344F">tratar
+      pendências, se
       houver</text>
     <path marker-end="url(#return-arrow)" d="M725 1890H550" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
-    <text font-weight="700" text-anchor="middle" x="638" y="1876" font-size="20" fill="#6B7889">Ainda não</text>
+    <text font-weight="700" text-anchor="middle" x="638" y="1876" font-size="20" fill="#6B7889">Ainda
+      não</text>
     <path marker-end="url(#return-arrow)" d="M150 1890H110V1736H600" stroke-linejoin="round" stroke-dasharray="7 6" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <path marker-end="url(#arrow)" d="M920 1968V2012" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
     <text font-weight="700" text-anchor="start" x="949" y="1997" font-size="20" fill="#097E87">Sim</text>
     <g id="utilizar-producao">
       <rect rx="8" x="600" width="640" y="2012" stroke-width="1.7" fill="#EBF6F0" stroke="#287953" height="88"></rect>
-      <text font-weight="700" text-anchor="middle" x="920" y="2045" font-size="25" fill="#18344F">Acessar os serviços em
+      <text font-weight="700" text-anchor="middle" x="920" y="2045" font-size="25" fill="#18344F">Acessar
+        os serviços em
         produção</text>
-      <text font-weight="400" text-anchor="middle" x="920" y="2076" font-size="21" fill="#496077">Utilizar a credencial
+      <text font-weight="400" text-anchor="middle" x="920" y="2076" font-size="21" fill="#496077">Utilizar
+        a credencial
         após a aprovação do Ministério da Saúde.</text>
     </g>
     <path marker-end="url(#arrow)" d="M920 2100V2144" stroke-linejoin="round" stroke-width="2.4" fill="none" stroke="#60758A" stroke-linecap="round"></path>
@@ -662,16 +700,21 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <text font-weight="700" text-anchor="middle" x="920" y="2177" font-size="23" fill="#FFFFFF">Integração
       concluída</text>
     <rect rx="12" x="56" width="1488" y="2240" stroke-width="1.7" fill="#EDF2F8" stroke="none" height="142"></rect>
-    <text font-weight="700" text-anchor="start" x="84" y="2275" font-size="17" fill="#4E6680">ORIENTAÇÕES E
+    <text font-weight="700" text-anchor="start" x="84" y="2275" font-size="17" fill="#4E6680">ORIENTAÇÕES
+      E
       SUPORTE</text>
-    <text font-weight="700" text-anchor="start" x="84" y="2311" font-size="22" fill="#18344F">Manual de apoio para
+    <text font-weight="700" text-anchor="start" x="84" y="2311" font-size="22" fill="#18344F">Manual
+      de apoio para
       solicitação de credenciais</text>
-    <text font-weight="400" text-anchor="start" x="84" y="2342" font-size="20" fill="#496077">Disponível no Portal de
+    <text font-weight="400" text-anchor="start" x="84" y="2342" font-size="20" fill="#496077">Disponível
+      no Portal de
       Serviços do DATASUS.</text>
     <a rel="noopener noreferrer" xmlns:xlink="http://www.w3.org/1999/xlink" href="https://webatendimento.saude.gov.br/faq/rnds" xlink:href="https://webatendimento.saude.gov.br/faq/rnds" aria-label="Abrir a Central de Atendimento RNDS" target="_blank">
       <title>Abrir a Central de Atendimento RNDS</title>
-      <text font-weight="700" text-anchor="start" x="810" y="2311" font-size="22" fill="#1865AC" class="link-text">Central de Atendimento RNDS</text>
-      <text font-weight="400" text-anchor="start" x="810" y="2342" font-size="20" fill="#1865AC" class="link-text">https://webatendimento.saude.gov.br/faq/rnds</text>
+      <text font-weight="700" text-anchor="start" x="810" y="2311" font-size="22" fill="#1865AC" class="link-text">Central de Atendimento RNDS
+      </text>
+      <text font-weight="400" text-anchor="start" x="810" y="2342" font-size="20" fill="#1865AC" class="link-text">https://webatendimento.saude.gov.br/faq/rnds
+      </text>
       <g stroke-linejoin="round" stroke-width="1.8" fill="none" stroke="#1865AC" stroke-linecap="round">
         <path d="M1477 2294h10v10m0-10L1474 2307"></path>
         <path d="M1472 2298h-3v15h15v-3"></path>
@@ -683,6 +726,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <h3>Roteiro para o integrador</h3>
   <p>Consulte as orientações gerais e, em seguida, as especificações do modelo que será integrado.</p>
   <ul>
+    <li>
+      <a href="abstract.html"><i>Abstract</i></a>: Introdução e resumo deste guia, em inglês. <i>Introduction
+        and summary of this guide, in English. </i>
+    </li>
     <li>
       <a href="lives.html">Lives</a>: Lives sobre os Guias de Implementação da RNDS.
     </li>
@@ -749,7 +796,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
               </td>
               <td style="text-align:var(--ig-right);">&nbsp;
 
-                <a href="lives.html">seguinte &gt;</a>
+                <a href="abstract.html">seguinte &gt;</a>
 
               </td>
             </tr>
@@ -765,8 +812,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG &copy; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.rnds.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-12-09 14:45:00 -0300">
-    2026-12-09
+  <span title="2026-12-11 10:39:00 -0300">
+    2026-12-11
   </span>
 
           <br/>

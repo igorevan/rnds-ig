@@ -13,7 +13,7 @@
   <title value="Guia de Implementação Base da Rede Nacional de Dados em Saúde (RNDS)"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-12-09T14:45:39-03:00"/>
+  <date value="2026-12-11T10:39:57-03:00"/>
   <publisher value="Ministério da Saúde do Brasil"/>
   <contact>
     <name value="Ministério da Saúde do Brasil"/>
@@ -333,6 +333,11 @@
       <page>
         <nameUrl value="index.html"/>
         <title value="Principal"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="abstract.html"/>
+        <title value="Abstract"/>
         <generation value="html"/>
       </page>
       <page>

@@ -2,8 +2,8 @@ RNDSIG : Validation Results
 =========================================
 
 err = 0, warn = 0, info = 0, broken links = 0
-IG Publisher Version: 3.0.10
-Generated Wed Dec 09 14:46:15 BRT 2026. FHIR version 4.0.1 for br.gov.saude.rnds.fhir#1.0.0 (canonical = https://fhir.saude.gov.br)
+IG Publisher Version: 3.0.11
+Generated Fri Dec 11 10:41:07 BRT 2026. FHIR version 4.0.1 for br.gov.saude.rnds.fhir#1.0.0 (canonical = https://fhir.saude.gov.br)
  Build Errors : 0 / 0 / 0
  /home/igor/rnds-ig/input/myig : 0 / 0 / 2
  /home/igor/rnds-ig/input/resources/CapabilityStatement-EHRServices : 0 / 7 / 2
