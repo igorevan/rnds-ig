@@ -25,7 +25,7 @@ Este sistema de códigos é referenciado na definição dos seguintes conjuntos 
   "title" : "Catálogo de Mensagens e Erros da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-11T10:39:57-03:00",
+  "date" : "2026-12-14T14:51:34-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
