@@ -177,6 +177,20 @@
           </code>
         </td>
       </tr>
+      <tr>
+        <td><code>
+            <strong>CMD</strong>
+          </code><br />Conjunto Mínimo de Dados</td>
+        <td>
+          <a href="https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-11.952-de-13-de-julho-de-2026-718727333">Portaria
+            GM/MS nº 11.952, de 13 de Julho de 2026</a>
+        </td>
+        <td>
+          <code>
+            <a href="https://fhir.saude.gov.br/cmd/">fhir.saude.gov.br/cmd</a>
+          </code>
+        </td>
+      </tr>
     </tbody>
   </table>
   <table class="grid" style="width: 100%;">

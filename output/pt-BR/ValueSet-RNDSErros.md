@@ -31,7 +31,7 @@ Este conjunto de valores não é utilizado aqui; pode ser utilizado noutro local
   "title" : "Mensagens e Erros da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-14T14:51:34-03:00",
+  "date" : "2026-12-17T21:31:10-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",

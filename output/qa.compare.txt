@@ -1,10 +1,10 @@
 RNDSIG : Validation Results
 =========================================
 
-err = 0, warn = 21, info = 7, broken links = 7
+err = 0, warn = 21, info = 7, broken links = 8
 $--
 Generated $--. FHIR version $-- for br.gov.saude.rnds.fhir#$-- (canonical = https://fhir.saude.gov.br)
- Build Errors : 7 / 12 / 0
+ Build Errors : 8 / 12 / 0
  /home/igor/rnds-ig/input/myig : 0 / 0 / 2
  /home/igor/rnds-ig/input/resources/CapabilityStatement-EHRServices : 0 / 7 / 2
  /home/igor/rnds-ig/input/resources/CodeSystem-RNDSErros : 0 / 1 / 6
@@ -27,6 +27,7 @@ ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/cod
 ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 383, column 14: The link 'https://fhir.saude.gov.br/sa/' for "fhir.saude.gov.br/sa" cannot be resolved
 ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 398, column 14: The link 'https://fhir.saude.gov.br/redfm/' for "fhir.saude.gov.br/redfm" cannot be resolved
 ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 413, column 14: The link 'https://fhir.saude.gov.br/repm/' for "fhir.saude.gov.br/repm" cannot be resolved
+ERROR: pt-BR/index.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/code/a at Line 427, column 14: The link 'https://fhir.saude.gov.br/cmd/' for "fhir.saude.gov.br/cmd" cannot be resolved
 WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
